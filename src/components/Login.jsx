@@ -53,16 +53,7 @@ const Login = () => {
 
         {error && <div className="error">{error}</div>}
 
-        <div
-          style={{
-            marginTop: "20px",
-            padding: "15px",
-            background: "#f8f9fa",
-            borderRadius: "8px",
-            fontSize: "14px",
-            color: "#666",
-          }}
-        >
+        <div className="demo-credentials">
           <strong>Demo Credentials:</strong>
           <br />
           Username: <code>testuser</code>
